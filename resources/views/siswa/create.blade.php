@@ -7,6 +7,6 @@
     <title>Document</title>
 </head>
 <body>
-<H1>ini hal create</H1>
+    <h1>ini hal create</h1>
 </body>
 </html>
